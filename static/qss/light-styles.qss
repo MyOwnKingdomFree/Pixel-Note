@@ -1,52 +1,11 @@
 
-QApplication, QWidget {
-    background-color: #1e1e2e;
-    color: #cdd6f4;
-    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-    font-size: 13px;
-    border: none;
-}
 
-QMainWindow, QDialog, QWidget {
-    background-color: #e0b1cb;
+QMainWindow{
+    background-color:#17161F;
     selection-background-color: #89b4fa;
     selection-color: #1e1e2e;
 }
 
-QPushButton {
-    background-color: #313244;
-    color: #cdd6f4;
-    border: 1px solid #45475a;
-    border-radius: 4px;
-    padding: 6px 14px;
-}
-
-QPushButton:hover {
-    background-color: #45475a;
-}
-
-QPushButton:pressed {
-    background-color: #585b70;
-}
-
-QPushButton:disabled {
-    background-color: #1e1e2e;
-    color: #585b70;
-}
-
-QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QComboBox {
-    background-color: #1e1e2e;
-    color: #cdd6f4;
-    border: 1px solid #45475a;
-    border-radius: 4px;
-    padding: 5px 8px;
-    selection-background-color: #89b4fa;
-    selection-color: #1e1e2e;
-}
-
-QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
-    border: 1px solid #89b4fa;
-}
 
 QScrollBar:vertical {
     background-color: #1e1e2e;
@@ -160,7 +119,67 @@ QTabBar::tab:hover:!selected {
 
 
 #sidebar{
-    background-color:#5e548e;
-    selection-background-color:#9f86c0;
+    background-color:#29263A;
+    
    
+}
+
+#sidebar QLabel{
+    padding:5px;
+    color:#F2EDE5;
+    background-color:transparent;
+    font-size:18px;
+}
+
+#content{
+    background-color:#211F2B;
+}
+#content QLabel{
+    background-color:transparent;
+}
+
+#sidebar QLabel:hover{
+    background-color:#7E91BE;
+}
+
+
+
+#add-note-dialog{
+    background-color:#68789E;
+}
+
+#add-note-dialog QLabel{
+    color:#1d3557;
+    background-color:transparent;
+}
+
+#add-note-dialog #label-text{
+    color:#1d3557;
+    font-size:16px;
+    font-weight:700;
+    background-color:transparent;
+}
+
+#add-note-dialog #input, #add-note-dialog #text-area{
+    color:white;
+    font-size:15px;
+}
+
+#add-note-dialog #btn{
+    background-color:#023047;
+    font-size:16px;
+    font-weight:800;
+}
+#add-note-dialog #btn:hover{
+    background-color:#1d3557;
+    
+}
+
+#note-container{
+    border:1px solid black;
+    background-color: yellow;
+}
+
+#note-container:hover{
+    background-color:orange;
 }

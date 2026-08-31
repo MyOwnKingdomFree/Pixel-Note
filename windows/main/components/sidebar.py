@@ -11,9 +11,13 @@ class SideBar(QWidget):
         self.layout_main = QVBoxLayout(self) 
         self.layout_main.setContentsMargins(0,0,0,0)
         self.layout_main.setSpacing(0)
-        label = QLabel("Baby")
-        label.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, False)
-        label.setStyleSheet("background-color: transparent;")
-        self.layout_main.addWidget(label)
-        
+        self.options = ["My Notes", "Settings"]
+
+        for option in self.options:
+            label = QLabel(option)
+            label.setFixedWidth(300)
+            label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+            self.layout_main.addWidget(label, alignment=Qt.AlignmentFlag.AlignCenter)
+
+        self.layout_main.addStretch()
         
